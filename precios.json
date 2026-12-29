@@ -1,0 +1,58 @@
+{
+  "negocio": "Carnicería Rancho Blanco",
+  "logo": "logo.png",
+  "secciones": [
+    {
+      "id": "res",
+      "titulo": "Res",
+      "subtitulo": "Precio por Kilo",
+      "tema": "tema-res",
+      "productos": [
+        { "nombre": "Peinecillo", "precio": 198 },
+        { "nombre": "Bistec", "precio": 192 },
+        { "nombre": "Costilla de res", "precio": 154 },
+        { "nombre": "Cocido", "precio": 164 },
+        { "nombre": "Hígado", "precio": 68 },
+        { "nombre": "Arrachera marinada", "precio": 226 },
+        { "nombre": "Arrachera natural", "precio": 198 },
+        { "nombre": "Picaña", "precio": 0 },
+        { "nombre": "Molida de res", "precio": 192 },
+        { "nombre": "Hamburguesa", "precio": 166 }
+      ]
+    },
+    {
+      "id": "cerdo",
+      "titulo": "Cerdo",
+      "subtitulo": "Precio por Kilo",
+      "tema": "tema-cerdo",
+      "productos": [
+        { "nombre": "Costilla de cerdo", "precio": 0 },
+        { "nombre": "Pierna", "precio": 0 },
+        { "nombre": "Lomo", "precio": 0 },
+        { "nombre": "Aleta", "precio": 0 },
+        { "nombre": "Molida de cerdo", "precio": 0 },
+        { "nombre": "Cabeza", "precio": 0 },
+        { "nombre": "Manitas", "precio": 0 },
+        { "nombre": "Chorizo / Longaniza", "precio": 0 },
+        { "nombre": "Tocino", "precio": 0 },
+        { "nombre": "Chuleta ahumada", "precio": 0 }
+      ]
+    },
+    {
+      "id": "varios",
+      "titulo": "Productos Varios",
+      "subtitulo": "Lácteos, Congelados y Pollo",
+      "tema": "tema-varios",
+      "productos": [
+        { "nombre": "Adobera 1/2 kg", "precio": 0 },
+        { "nombre": "Adobera 1/4 kg", "precio": 0 },
+        { "nombre": "Queso amarillo", "precio": 0 },
+        { "nombre": "Papa a la francesa", "precio": 0 },
+        { "nombre": "Papa gajo", "precio": 0 },
+        { "nombre": "Papa hashbrown", "precio": 0 },
+        { "nombre": "Pechuga con hueso", "precio": 0 },
+        { "nombre": "Nuggets", "precio": 0 }
+      ]
+    }
+  ]
+}
